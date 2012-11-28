@@ -1,5 +1,7 @@
 This wiki page contains a list of known ref "type" implementations. Add to this list if you create one of your own!
 
+# Built-in "types"
+
 `ref` itself comes with "type" implementations for the most basic C types:
 
   * void
@@ -28,3 +30,10 @@ This wiki page contains a list of known ref "type" implementations. Add to this 
   * longlong
   * ulonglong
   * size_t
+
+# Type "generators"
+
+  * [ref-array](https://github.com/TooTallNate/ref-array) - Generates "type" instances that is are Array of another "type".
+  * [ref-bitfield](https://github.com/Benvie/ref-bitfield) - Generates "type" instances that map named properties to a bit-packed Integer.
+  * [ref-struct](https://github.com/TooTallNate/ref-struct) - Generates "type" instances that are a "struct" of one or more other "type"s.
+  * [ref-union](https://github.com/TooTallNate/ref-union) - Generates "type" instances that are a "union" of one or more other "type"s.
