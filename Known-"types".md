@@ -37,4 +37,5 @@ This wiki page contains a list of known ref "type" implementations. Add to this 
   * [ref-bitfield](https://github.com/Benvie/ref-bitfield) - Generates "type" instances that map named properties to a bit-packed Integer.
   * [ref-struct](https://github.com/TooTallNate/ref-struct) - Generates "type" instances that are a "struct" of one or more other "type"s.
   * [ref-union](https://github.com/TooTallNate/ref-union) - Generates "type" instances that are a "union" of one or more other "type"s.
-  * [ref-wchar](https://github.com/TooTallNate/ref-wchar) - A ref "type" implementation of `wchar_t *` (a.k.a. wide string) backed by [`node-iconv`](https://github.com/bnoordhuis/node-iconv)
+  * [ref-wchar](https://github.com/TooTallNate/ref-wchar) - A ref "type" implementation of `wchar_t *` (a.k.a. wide string) backed by [`node-iconv`](https://github.com/bnoordhuis/node-iconv).
+  * [enum](https://github.com/adrai/enum) - Enum is a javascript module that introduces the Enum Type. It works for node.js and in the browser.
