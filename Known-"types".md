@@ -31,7 +31,7 @@ This wiki page contains a list of known ref "type" implementations. Add to this 
   * ulonglong
   * size_t
 
-# Type "generators"
+# 3rd Party "Types"
 
   * [ref-array](https://github.com/TooTallNate/ref-array) - Generates "type" instances that are Array of another "type".
   * [ref-bitfield](https://github.com/Benvie/ref-bitfield) - Generates "type" instances that map named properties to a bit-packed Integer.
